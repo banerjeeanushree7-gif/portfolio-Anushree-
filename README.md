@@ -4,7 +4,7 @@
 
 Computer Science and Engineering student exploring Artificial Intelligence, Deep Learning and full-stack development, with a focus on building practical software that solves real-world problems.
 
-[Live Portfolio]((https://banerjeeanushree7-gif.github.io/portfolio-Anushree-/)) · [GitHub](https://github.com/banerjeeanushree7-gif) · [LinkedIn](https://www.linkedin.com/in/anushree-banerjee-4086b135a/) · [Email](mailto:banerjeeanushree7@gmail.com)
+[Live Portfolio]([https://banerjeeanushree7-gif.github.io/portfolio-Anushree-/]) · [GitHub](https://github.com/banerjeeanushree7-gif) · [LinkedIn](https://www.linkedin.com/in/anushree-banerjee-4086b135a/) · [Email](mailto:banerjeeanushree7@gmail.com)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
