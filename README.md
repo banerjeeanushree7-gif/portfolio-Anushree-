@@ -21,7 +21,6 @@ The portfolio is a central place to explore my projects, internships, technical 
 
 **Live Website:** https://banerjeeanushree7-gif.github.io/portfolio-Anushree-/
 
-> Replace `REPO-NAME` with your repository name. If the repository is named `banerjeeanushree7-gif.github.io`, the link is just `https://banerjeeanushree7-gif.github.io/`.
 
 ---
 
